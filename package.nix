@@ -36,11 +36,11 @@
 
 stdenv.mkDerivation rec {
   pname = "rustdesk";
-  version = "1.5.3";
+  version = "1.5.4";
 
   src = fetchurl {
     url = "https://github.com/rustdesk/rustdesk/releases/download/${version}/rustdesk-${version}-x86_64.deb";
-    hash = "sha256-gQltL2X9QzUlQMNRvKFbsHEqKm+e+kyV6f/yXLl7O4E=";
+    hash = "sha256-ohG7wbyQxhP8M309kwMPDpIqN7tsUxJvOjajxnjwppY=";
   };
 
   nativeBuildInputs = [
